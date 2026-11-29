@@ -1,6 +1,6 @@
 {
   "name": "meter_upload",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "title": "Meter readings upload v2",
   "description": "Local-first upload of utility meter readings with pluggable providers",
   "author": "mambursoft",
